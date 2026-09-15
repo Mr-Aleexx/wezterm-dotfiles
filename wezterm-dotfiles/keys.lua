@@ -6,7 +6,9 @@ function M.apply(config)
 
   config.keys = {
     { mods = "CTRL", key = "t", action = wezterm.action.SpawnTab("CurrentPaneDomain") },
-    { mods = "CTRL", key = "w", action = wezterm.action.CloseCurrentPane { confirm = true } },
+    { mods = "CTRL", key = "z", action = wezterm.action.CloseCurrentPane { confirm = true } },
+
+	{ mods = "CTRL|SHIFT", key = "t", action = wezterm.action.EmitEvent("open-theme-picker") },
 
     { mods = "LEADER", key = "b", action = wezterm.action.ActivateTabRelative(-1) },
     { mods = "LEADER", key = "n", action = wezterm.action.ActivateTabRelative(1) },
